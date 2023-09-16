@@ -15,4 +15,4 @@
 #### 2.Tại nhánh feature_newFeautre_p1, chọn Merge into Current Branch
 ![image](https://github.com/TrdHuy/ArtWiz/assets/32306489/239a5cd2-a98d-44db-95fa-d8096da4951b)
 
-#### Resolve conflict trên Visual studio
+#### 3.Resolve conflict trên Visual studio
