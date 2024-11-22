@@ -1,5 +1,3 @@
-# 🔥 [Tuyển dụng Developer .NET – Dự án ArtWiz] 🔥
-
 **ArtWiz** là một công cụ chỉnh sửa tệp SPR và PAK dành cho trò chơi JX, giúp quản lý và chỉnh sửa các tệp đồ họa trong game hiệu quả. Dự án đang cần tuyển thêm **lập trình viên .NET** để cùng phát triển và mở rộng tính năng.
 
 ---
